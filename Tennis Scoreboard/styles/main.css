@@ -1,0 +1,96 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f2f2f2;
+    padding: 40px;
+    display: flex;
+    justify-content: center;
+
+}
+.scoreboard-container {
+    width: 450px;
+    background: white;
+    border: 1px solid black;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+}
+.scoreboard {
+    border-bottom: 1px solid black;
+    padding: 40px 0;
+    font-size: 48px;
+    font-weight: bold;
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+}
+.players {
+    display: flex;
+    width: 100%;
+    text-align: center;
+}
+.players > button:disabled{
+    background: #d3d3d3;
+    cursor: default;
+}
+#winner-banner > button{
+    padding: 15px;
+    font-size: 16px;
+    font-weight: bold;
+    border: 0px solid black;
+    cursor: pointer;
+    color: white;
+    border-radius: 12px;
+}
+.players > button {
+    flex: 1;
+    padding: 15px;
+    font-size: 16px;
+    font-weight: bold;
+    background: white;
+    border: 0;
+    cursor: pointer;
+    border-bottom: 0;
+}
+.players > button:last-child {
+    border-left: 1px solid black;
+}
+button:hover {
+    background: #d3d3d3;
+}
+.btn-danger {
+    background: #d9534f;
+}
+.btn-danger:hover {
+    background: #b33c3a;
+}
+.score {
+    animation: pop 0.25s ease-out;
+}
+@keyframes pop {
+    0%   { transform: scale(1); }
+    40%  { transform: scale(1.35); }
+    100% { transform: scale(1); }
+}
+#winner-banner {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0,0,0,0.75);
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    font-size: 2rem;
+    gap: 20px;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.3s;
+}
+#winner-banner.show {
+    opacity: 1;
+    pointer-events: auto;
+}
+.hidden {
+    display: none;
+}

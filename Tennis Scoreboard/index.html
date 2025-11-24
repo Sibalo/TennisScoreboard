@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Tennis Scoreboard</title>
+        <link rel="stylesheet" href="styles/main.css" />
+    </head>
+    <body>
+        <div class="scoreboard-container">
+            <div id="winner-banner" class="hidden">
+                <div id="winner-text"></div>
+                <button class="btn-danger" id="resetBtn">New Game</button>
+            </div>
+            <div class="scoreboard">
+                <span id="p1Score" class="score">0</span>
+                <span>:</span>
+                <span id="p2Score" class="score">0</span>
+            </div>
+            <div class="players controls">
+                <button id="p1Btn">Player One</button>
+                <button id="p2Btn">Player Two</button>
+            </div>
+        </div>
+        <script src="scripts/main.js"></script>
+    </body>
+</html>
